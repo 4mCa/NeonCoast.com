@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ترمینال پشتیبانی و سفارش مستقیم تلگرام | NEONCOAST نئونکوست</title>
+  <meta name="description" content="ترمینال ارتباطی، سفارش مستقیم تلگرام، سوالات متداول و وضعیت سرورهای آنلاین بازی سایبرپانک نئونکوست." />
+  <meta property="og:title" content="ترمینال پشتیبانی و سفارش مستقیم تلگرام | NEONCOAST نئونکوست" />
+  <meta property="og:description" content="سفارش مستقیم در تلگرام و ارتباط با پشتیبانی بازی نئونکوست." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#09090b" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'surface': '#09090b',
+            'surface-dim': '#050507',
+            'surface-container': '#141419',
+            'surface-container-low': '#0f0f13',
+            'surface-container-high': '#1e1e26',
+            'surface-container-lowest': '#050505',
+            'surface-tint': '#00f3ff',
+            'surface-tint-dim': '#00b4bd',
+            'primary': '#e3fdff',
+            'on-primary': '#00373a',
+            'secondary': '#ebb2ff',
+            'secondary-container': '#ce5dff',
+            'on-secondary': '#480064',
+            'error': '#ff3b56',
+            'success': '#00ff9d',
+            'outline-variant': '#3a494b'
+          },
+          fontFamily: {
+            'vazir': ['Vazirmatn', 'sans-serif'],
+            'sora': ['Sora', 'Vazirmatn', 'sans-serif'],
+            'mono': ['Space Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Google Fonts & Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Sora:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-surface text-zinc-100 font-vazir antialiased selection:bg-surface-tint selection:text-on-primary relative">
+
+  <!-- Scanline Overlay Effect -->
+  <div class="scanline"></div>
+
+  <!-- Background Cyberpunk Grid -->
+  <div class="fixed inset-0 w-full h-full z-0 pointer-events-none bg-grid-hud opacity-20"></div>
+
+  <!-- ========================================================================= -->
+  <!-- HEADER / NAVBAR -->
+  <!-- ========================================================================= -->
+  <header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl border-b border-surface-tint/15">
+    <div class="max-w-7xl mx-auto h-20 px-4 sm:px-8 flex items-center justify-between">
+      
+      <!-- Brand Logo & Title -->
+      <div class="flex items-center gap-8">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-9 h-9 relative flex items-center justify-center">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsdG9sxqIWpN43WQZGMdxKc4HKgvq706lVSVgZM9sIzQ6PL8B0UptCgoHZatf8pAkaiCFCxd6yX00xUA_uz5S-UqU9DzmXWaz8DYfT2b_AQOb6F-ZFsmmE3UjgHAddr399inUW1NJ5RhaBZTchJuwoKb1vUrG_NwyyUofQBAtEFgO9XpQT9tGO_YN-GywglrSSDvNJwGwobymelyOdM8J01ZO8q8mbPTrmK3VX99eFTGwSdMxaJXfdvw" alt="NEONCOAST Logo" class="h-8 w-auto object-contain filter drop-shadow-[0_0_10px_rgba(0,243,255,0.7)] group-hover:scale-110 transition-transform" />
+          </div>
+          <div class="flex flex-col">
+            <span class="font-sora text-xl font-bold tracking-wider text-surface-tint uppercase drop-shadow-[0_0_12px_rgba(0,243,255,0.5)]">NEONCOAST</span>
+            <span class="text-[10px] text-zinc-400 font-mono tracking-widest uppercase">سیستم بازی نئونکوست</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-1">
+          <a href="index.html" class="px-4 py-2 text-sm font-medium text-zinc-400 hover:text-zinc-100 hover:border-b-2 hover:border-surface-tint/50 transition-all">بازی اصلی</a>
+          <a href="products.html" class="px-4 py-2 text-sm font-medium text-zinc-400 hover:text-zinc-100 hover:border-b-2 hover:border-surface-tint/50 transition-all">فروشگاه و ناوگان</a>
+          <a href="about.html" class="px-4 py-2 text-sm font-medium text-zinc-400 hover:text-zinc-100 hover:border-b-2 hover:border-surface-tint/50 transition-all">جهان بازی و کاراکترها</a>
+          <a href="contact.html" class="px-4 py-2 text-sm font-medium text-surface-tint border-b-2 border-surface-tint transition-all">ترمینال و سفارش تلگرام</a>
+        </nav>
+      </div>
+
+      <!-- Header Action Controls -->
+      <div class="flex items-center gap-3 sm:gap-4">
+        <!-- Sound FX Toggle Button -->
+        <button id="sound-toggle-btn" class="w-10 h-10 border border-zinc-800 bg-surface-container/60 text-zinc-400 hover:text-surface-tint hover:border-surface-tint/40 flex items-center justify-center rounded-sm transition-all" title="فعال/غیرفعال‌سازی افکت‌های صوتی">
+          <span class="material-symbols-outlined text-lg">volume_up</span>
+        </button>
+
+        <!-- Cart Trigger Button -->
+        <button class="cart-open-trigger relative px-3 py-2 border border-zinc-800 bg-surface-container/60 text-zinc-300 hover:border-surface-tint/50 hover:text-surface-tint flex items-center gap-2 rounded-sm transition-all">
+          <span class="material-symbols-outlined text-lg">shopping_bag</span>
+          <span class="hidden sm:inline text-xs font-mono">سبد سفارش</span>
+          <span class="cart-count-badge hidden absolute -top-1.5 -left-1.5 w-5 h-5 bg-secondary-container text-zinc-900 text-[11px] font-bold rounded-full items-center justify-center shadow-[0_0_10px_rgba(206,93,255,0.8)]">0</span>
+        </button>
+
+        <!-- Direct Telegram Quick Action -->
+        <a href="https://t.me/NeoncoastGameBot" target="_blank" rel="noopener noreferrer" class="cyber-btn bg-[#0088cc] text-white font-bold text-xs sm:text-sm px-5 sm:px-6 py-2.5 uppercase shadow-[0_0_20px_rgba(0,136,204,0.5)] flex items-center gap-2">
+          <span>ربات تلگرام</span>
+          <span class="material-symbols-outlined text-base">send</span>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-zinc-300 hover:text-surface-tint border border-zinc-800 rounded-sm">
+          <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-drawer" class="fixed inset-0 z-50 bg-surface/95 backdrop-blur-2xl border-l border-surface-tint/20 p-6 flex flex-col justify-between hidden lg:hidden">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-zinc-800">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsdG9sxqIWpN43WQZGMdxKc4HKgvq706lVSVgZM9sIzQ6PL8B0UptCgoHZatf8pAkaiCFCxd6yX00xUA_uz5S-UqU9DzmXWaz8DYfT2b_AQOb6F-ZFsmmE3UjgHAddr399inUW1NJ5RhaBZTchJuwoKb1vUrG_NwyyUofQBAtEFgO9XpQT9tGO_YN-GywglrSSDvNJwGwobymelyOdM8J01ZO8q8mbPTrmK3VX99eFTGwSdMxaJXfdvw" alt="NEONCOAST Logo" class="h-7 w-auto" />
+          <span class="font-sora font-bold text-surface-tint tracking-wider">NEONCOAST</span>
+        </div>
+        <button id="close-mobile-drawer" class="text-zinc-400 hover:text-surface-tint p-2">
+          <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-4 mt-8">
+        <a href="index.html" class="flex items-center justify-between p-3 bg-surface-container/40 border border-zinc-800 text-zinc-200 hover:border-surface-tint/40 rounded-sm">
+          <span>بازی اصلی</span>
+          <span class="material-symbols-outlined text-sm">home</span>
+        </a>
+        <a href="products.html" class="flex items-center justify-between p-3 bg-surface-container/40 border border-zinc-800 text-zinc-200 hover:border-surface-tint/40 rounded-sm">
+          <span>فروشگاه پکیج‌ها و ناوگان</span>
+          <span class="material-symbols-outlined text-sm">storefront</span>
+        </a>
+        <a href="about.html" class="flex items-center justify-between p-3 bg-surface-container/40 border border-zinc-800 text-zinc-200 hover:border-surface-tint/40 rounded-sm">
+          <span>نقشه جهان و پرونده سوژه‌ها</span>
+          <span class="material-symbols-outlined text-sm">map</span>
+        </a>
+        <a href="contact.html" class="flex items-center justify-between p-3 bg-surface-container border border-surface-tint/30 text-surface-tint rounded-sm">
+          <span class="font-bold">ترمینال پشتیبانی و سفارش تلگرام</span>
+          <span class="material-symbols-outlined text-sm">send</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-6 border-t border-zinc-800 flex flex-col gap-3">
+      <button class="cart-open-trigger w-full py-3 bg-surface-container border border-surface-tint/40 text-surface-tint font-bold rounded-sm flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined">shopping_bag</span>
+        <span>مشاهده سبد سفارشات</span>
+      </button>
+      <div class="text-center text-xs text-zinc-500 font-mono">NEONCOAST OS v4.2 // SUPPORT UPLINK</div>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- MAIN CONTENT -->
+  <!-- ========================================================================= -->
+  <main class="relative z-10 pt-28 pb-24 max-w-7xl mx-auto px-4 sm:px-8 space-y-24">
+
+    <!-- ========================================================================= -->
+    <!-- SECTION 1: TELEGRAM ORDER & SUPPORT UPLINK -->
+    <!-- ========================================================================= -->
+    <section>
+      <!-- Title Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between border-b border-surface-tint/20 pb-6 mb-12 gap-4">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 bg-[#0088cc]/20 border border-[#0088cc]/40 text-[#0088cc] text-xs font-mono rounded-full mb-3">
+            <span class="w-2 h-2 rounded-full bg-[#0088cc] animate-ping"></span>
+            <span>درگاه مستقیم تلگرام // TELEGRAM DIRECT UPLINK</span>
+          </div>
+          <h1 class="text-4xl sm:text-5xl font-black text-zinc-100 uppercase tracking-tight">
+            ترمینال سفارش و <span class="text-surface-tint">پشتیبانی نئونکوست</span>
+          </h1>
+          <p class="text-zinc-400 text-xs sm:text-sm mt-1">
+            سفارش بدون واسطه با تحویل خودکار لایسنس و پشتیبانی اختصاصی ۲۴ ساعته در تلگرام.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2 font-mono text-xs text-zinc-400">
+          <span class="w-2.5 h-2.5 rounded-full bg-success"></span>
+          <span>پاسخگویی پشتیبانان: کمتر از ۱۵ دقیقه</span>
+        </div>
+      </div>
+
+      <!-- Main Two Column Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left Column: Interactive Telegram Order Form -->
+        <div class="lg:col-span-7 cyber-card p-6 sm:p-8 rounded-xl border-surface-tint/30 space-y-6">
+          <div class="flex items-center justify-between pb-4 border-b border-zinc-800">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-2xl text-surface-tint">receipt_long</span>
+              <h3 class="font-bold text-lg text-zinc-100">فرم ثبت سفارش اختصاصی تلگرام</h3>
+            </div>
+            <span class="font-mono text-xs text-zinc-500">فرم رمزنگاری شده ۲۵۶ بیتی</span>
+          </div>
+
+          <form id="uplink-order-form" onsubmit="event.preventDefault(); window.NeoncoastEngine.openTelegramOrderModal();" class="space-y-4">
+            
+            <!-- Package Selection -->
+            <div>
+              <label class="block text-xs font-medium text-zinc-300 mb-1.5">انتخاب نسخه یا آیتم بازی:</label>
+              <select id="form-package-select" class="w-full px-4 py-3 bg-surface-container-low border border-zinc-700 text-zinc-100 rounded-sm text-sm focus:border-surface-tint outline-none">
+                <option value="pkg-deluxe">نسخه دلوکس (Deluxe Edition) - $29.98 [شامل Tempest GT]</option>
+                <option value="pkg-standard">نسخه استاندارد (Standard Edition) - $19.98</option>
+                <option value="pkg-ultimate">نسخه آلتیمیت (Ultimate Edition) - $39.98 [دسترسی کامل و DLCها]</option>
+                <option value="veh-aegis-gt">هایپرکار Aegis Tempest GT - 2,145,800 CR ($14.99)</option>
+                <option value="veh-vortex-r2">خودروی اسپرت Vortex R2 - 1,480,000 CR ($9.99)</option>
+              </select>
+            </div>
+
+            <!-- Customer Name -->
+            <div>
+              <label class="block text-xs font-medium text-zinc-300 mb-1.5">نام یا نام مستعار گیمر:</label>
+              <input type="text" id="form-customer-name" placeholder="مثال: آرش سپهری / CyberGhost" required class="w-full px-4 py-3 bg-surface-container-low border border-zinc-700 text-zinc-100 rounded-sm text-sm focus:border-surface-tint outline-none" />
+            </div>
+
+            <!-- Telegram / Mobile -->
+            <div>
+              <label class="block text-xs font-medium text-zinc-300 mb-1.5">آیدی تلگرام یا شماره موبایل جهت دریافت لایسنس:</label>
+              <input type="text" id="form-customer-contact" placeholder="مثال: @username یا 0912..." required class="w-full px-4 py-3 bg-surface-container-low border border-zinc-700 text-zinc-100 rounded-sm text-sm focus:border-surface-tint outline-none" />
+            </div>
+
+            <!-- Payment Method -->
+            <div>
+              <label class="block text-xs font-medium text-zinc-300 mb-1.5">روش پرداخت دلخواه:</label>
+              <select class="w-full px-4 py-3 bg-surface-container-low border border-zinc-700 text-zinc-100 rounded-sm text-sm focus:border-surface-tint outline-none">
+                <option value="usdt">تتر (USDT - شبکه TRC20 / TON)</option>
+                <option value="shetab">کارت به کارت شتاب (ریالی ایران)</option>
+                <option value="ton">کیف پول تون و تلگرام استارز (TON / Stars)</option>
+                <option value="crypto">بیت کوین یا اتریوم (BTC / ETH)</option>
+              </select>
+            </div>
+
+            <!-- Notes -->
+            <div>
+              <label class="block text-xs font-medium text-zinc-300 mb-1.5">توضیحات و پلتفرم مد نظر (Steam, PS5, Xbox):</label>
+              <textarea rows="3" placeholder="مثال: لایسنس استیم نسخه گلوبال تحویل شود..." class="w-full px-4 py-3 bg-surface-container-low border border-zinc-700 text-zinc-100 rounded-sm text-sm focus:border-surface-tint outline-none"></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="w-full py-4 bg-[#0088cc] hover:bg-[#0099e6] text-white font-bold text-sm uppercase rounded-sm shadow-[0_0_25px_rgba(0,136,204,0.5)] flex items-center justify-center gap-2 transition-all">
+              <span class="material-symbols-outlined text-base">send</span>
+              <span>تولید پیش‌فاکتور و ارسال به تلگرام</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right Column: Live Uplink Node Status & Bot Cards -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- Telegram Direct Bot Link Card -->
+          <div class="cyber-card p-6 rounded-xl border-[#0088cc]/40 bg-gradient-to-br from-[#0088cc]/10 to-surface-container space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-[#0088cc] text-white flex items-center justify-center shadow-[0_0_15px_rgba(0,136,204,0.6)]">
+                <span class="material-symbols-outlined text-2xl">smart_toy</span>
+              </div>
+              <div>
+                <h4 class="font-bold text-base text-zinc-100">ربات رسمی نئونکوست</h4>
+                <span class="text-xs text-[#0088cc] font-mono">@NeoncoastGameBot</span>
+              </div>
+            </div>
+            <p class="text-xs text-zinc-300 leading-relaxed">
+              با ارسال پیام به ربات رسمی، می‌توانید وضعیت سفارش‌های قبلی را پیگیری کرده و راهنمای نصب و کلیدهای بازی را به صورت آنی دریافت کنید.
+            </p>
+            <a href="https://t.me/NeoncoastGameBot" target="_blank" rel="noopener noreferrer" class="w-full py-3 bg-[#0088cc] text-white font-bold text-xs uppercase rounded-sm flex items-center justify-center gap-2 hover:bg-[#0099e6] transition-colors">
+              <span>ورود مستقیم به ربات تلگرام</span>
+              <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+          </div>
+
+          <!-- Telegram Support Specialist Card -->
+          <div class="cyber-card p-6 rounded-xl border-zinc-800 space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-surface-container border border-surface-tint/40 text-surface-tint flex items-center justify-center">
+                <span class="material-symbols-outlined text-2xl">support_agent</span>
+              </div>
+              <div>
+                <h4 class="font-bold text-base text-zinc-100">پشتیبانی انسانی ۲۴/۷</h4>
+                <span class="text-xs text-surface-tint font-mono">@NeoncoastSupport</span>
+              </div>
+            </div>
+            <p class="text-xs text-zinc-400 leading-relaxed">
+              پاسخگویی به سوالات فنی، راهنمایی پرداخت‌های ریالی و حل مشکلات نصب با اپراتورهای مسلط به زبان فارسی.
+            </p>
+            <a href="https://t.me/NeoncoastGameBot" target="_blank" rel="noopener noreferrer" class="w-full py-3 bg-surface-container border border-surface-tint/40 text-surface-tint font-bold text-xs uppercase rounded-sm flex items-center justify-center gap-2 hover:bg-surface-tint hover:text-on-primary transition-all">
+              <span>ارتباط با پشتیبان در تلگرام</span>
+              <span class="material-symbols-outlined text-sm">chat</span>
+            </a>
+          </div>
+
+          <!-- Server Network Telemetry Node Status -->
+          <div class="cyber-card p-5 rounded-xl border-zinc-800 space-y-3 font-mono text-xs">
+            <div class="flex items-center justify-between border-b border-zinc-800 pb-2">
+              <span class="text-zinc-400 font-bold uppercase">وضعیت سرورهای جهانی (Nodes)</span>
+              <span class="text-success flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>فعال</span>
+            </div>
+
+            <div class="flex items-center justify-between py-1 border-b border-zinc-800/60">
+              <span class="text-zinc-300">نود خاورمیانه (تهران)</span>
+              <span class="text-surface-tint">14ms // 99.98%</span>
+            </div>
+
+            <div class="flex items-center justify-between py-1 border-b border-zinc-800/60">
+              <span class="text-zinc-300">نود اروپا (فرانکفورت)</span>
+              <span class="text-surface-tint">68ms // 99.95%</span>
+            </div>
+
+            <div class="flex items-center justify-between py-1">
+              <span class="text-zinc-300">نود آسیا (توکیو)</span>
+              <span class="text-surface-tint">120ms // 99.99%</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- SECTION 2: FREQUENTLY ASKED QUESTIONS (FAQ) -->
+    <!-- ========================================================================= -->
+    <section>
+      <div class="border-b border-surface-tint/20 pb-4 mb-8">
+        <span class="font-mono text-xs text-secondary uppercase tracking-widest">پرسش‌های پرتکرار // FAQ</span>
+        <h2 class="text-3xl font-black text-zinc-100 uppercase mt-1">سوالات متداول بازیکنان</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- FAQ 1 -->
+        <div class="cyber-card p-6 rounded-lg border-zinc-800 space-y-2">
+          <h4 class="font-bold text-sm text-zinc-100 flex items-center gap-2">
+            <span class="material-symbols-outlined text-surface-tint text-base">help</span>
+            <span>نحوه تحویل لایسنس و فعال‌سازی بازی در تلگرام چگونه است؟</span>
+          </h4>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            پس از ثبت سفارش و تایید پرداخت در تلگرام، کلید دیجیتال یا اکانت اختصاصی شما به همراه راهنمای فعال‌سازی گام‌به‌گام در کمتر از ۱۵ دقیقه توسط ربات و پشتیبان برای شما ارسال خواهد شد.
+          </p>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="cyber-card p-6 rounded-lg border-zinc-800 space-y-2">
+          <h4 class="font-bold text-sm text-zinc-100 flex items-center gap-2">
+            <span class="material-symbols-outlined text-surface-tint text-base">help</span>
+            <span>سیستم مورد نیاز برای اجرای بازی روی کامپیوتر (PC) چیست؟</span>
+          </h4>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            حداقل سیستم: پردازنده Intel i5 نسل ۸ / گرافیک GTX 1060 یا RX 580 با ۱۶ گیگابایت رم. سیستم پیشنهادی برای نرخ فریم بالا با Ray Tracing: پردازنده Core i7 نسل ۱۲ / گرافیک RTX 3070 یا بالاتر و درایو SSD.
+          </p>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="cyber-card p-6 rounded-lg border-zinc-800 space-y-2">
+          <h4 class="font-bold text-sm text-zinc-100 flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary text-base">help</span>
+            <span>آیا بازی روی کنسول‌های PS5 و Xbox Series X|S نیز فعال می‌شود؟</span>
+          </h4>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            بله، نسخه‌های استاندارد، دلوکس و آلتیمیت برای هر سه پلتفرم PC (Steam/Epic)، پلی‌استیشن ۵ و ایکس‌باکس سریز موجود بوده و هنگام سفارش پلتفرم دلخواه خود را تعیین می‌نمایید.
+          </p>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="cyber-card p-6 rounded-lg border-zinc-800 space-y-2">
+          <h4 class="font-bold text-sm text-zinc-100 flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary text-base">help</span>
+            <span>گارانتی و پشتیبانی در صورت بروز مشکل چگونه است؟</span>
+          </h4>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            تمامی لایسنس‌ها دارای گارانتی مادام‌العمر تعویض و پشتیبانی ۲۴ ساعته در تلگرام هستند و در صورت هرگونه مشکل، تیم فنی مستقیماً راهنمایی خواهد کرد.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================= -->
+  <!-- CART DRAWER MODAL -->
+  <!-- ========================================================================= -->
+  <div id="cart-drawer-modal" class="fixed inset-0 z-[9998] bg-black/80 backdrop-blur-md items-center justify-end hidden opacity-0 transition-all duration-300">
+    <div class="w-full max-w-md h-full bg-surface-container border-r border-surface-tint/30 p-6 flex flex-col justify-between shadow-2xl overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-zinc-800">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-surface-tint">shopping_cart</span>
+            <h3 class="font-bold text-lg text-zinc-100">سبد سفارشات بازی</h3>
+          </div>
+          <button id="close-cart-drawer" class="text-zinc-400 hover:text-surface-tint p-1">
+            <span class="material-symbols-outlined text-2xl">close</span>
+          </button>
+        </div>
+
+        <div id="cart-items-list" class="mt-6 space-y-3">
+          <!-- JS fills this -->
+        </div>
+      </div>
+
+      <div class="pt-6 border-t border-zinc-800 space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="text-zinc-400 text-sm">مجموع سبد خرید:</span>
+          <span id="cart-total-price" class="text-lg font-black text-surface-tint font-mono">۰</span>
+        </div>
+
+        <button id="cart-proceed-checkout" class="w-full py-3.5 bg-surface-tint text-on-primary font-bold text-sm uppercase shadow-[0_0_20px_rgba(0,243,255,0.4)] hover:shadow-[0_0_30px_rgba(0,243,255,0.7)] flex items-center justify-center gap-2 rounded-sm transition-all">
+          <span>تکمیل و ارسال سفارش به تلگرام</span>
+          <span class="material-symbols-outlined text-base">send</span>
+        </button>
+
+        <button id="cart-clear-btn" class="w-full py-2 bg-zinc-900 border border-zinc-800 text-zinc-400 hover:text-error text-xs transition-colors">
+          خالی کردن سبد خرید
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- TELEGRAM ORDER MODAL -->
+  <!-- ========================================================================= -->
+  <div id="telegram-order-modal" class="cyber-modal fixed inset-0 z-[10000] bg-black/85 backdrop-blur-xl flex items-center justify-center p-4">
+    <div class="relative w-full max-w-2xl bg-surface-container border border-surface-tint/40 rounded-lg p-6 sm:p-8 shadow-[0_0_60px_rgba(0,243,255,0.25)] max-h-[90vh] overflow-y-auto">
+      
+      <div class="flex items-center justify-between pb-4 border-b border-zinc-800">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-[#0088cc]/20 border border-[#0088cc] flex items-center justify-center text-[#0088cc]">
+            <span class="material-symbols-outlined">send</span>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-zinc-100">سفارش مستقیم از طریق تلگرام</h3>
+            <span class="text-xs text-zinc-400 font-mono">ربات و پشتیبانی رسمی: @NeoncoastGameBot</span>
+          </div>
+        </div>
+        <button id="close-telegram-modal" class="text-zinc-400 hover:text-surface-tint p-1">
+          <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+      </div>
+
+      <div class="my-6 p-4 bg-surface-container-lowest border border-zinc-800 rounded-sm space-y-3">
+        <div class="flex items-center justify-between text-xs font-mono border-b border-zinc-800 pb-2">
+          <span class="text-zinc-400">کد پیگیری سیستمی:</span>
+          <span id="tg-tracking-code" class="text-surface-tint font-bold">NC-665522</span>
+        </div>
+
+        <div id="tg-modal-items-summary" class="space-y-2">
+          <!-- JS fills this -->
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-zinc-800">
+          <span class="font-bold text-sm text-zinc-200">مجموع قابل پرداخت:</span>
+          <span id="tg-modal-total-price" class="text-base font-black text-secondary font-mono">$29.98</span>
+        </div>
+      </div>
+
+      <div class="space-y-4 mb-6">
+        <div>
+          <label class="block text-xs font-medium text-zinc-300 mb-1.5">نام یا نام مستعار خریدار:</label>
+          <input type="text" id="tg-input-name" placeholder="مثال: شاهین پیروز / NightBlade" class="w-full px-4 py-2.5 bg-surface-container-low border border-zinc-700 text-zinc-100 rounded-sm text-sm focus:border-surface-tint outline-none" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-medium text-zinc-300 mb-1.5">آیدی تلگرام یا شماره موبایل:</label>
+          <input type="text" id="tg-input-contact" placeholder="مثال: @username یا 0912..." class="w-full px-4 py-2.5 bg-surface-container-low border border-zinc-700 text-zinc-100 rounded-sm text-sm focus:border-surface-tint outline-none" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-medium text-zinc-300 mb-1.5">روش پرداخت پیشنهادی:</label>
+          <select id="tg-input-payment" class="w-full px-4 py-2.5 bg-surface-container-low border border-zinc-700 text-zinc-100 rounded-sm text-sm focus:border-surface-tint outline-none">
+            <option value="تتر (USDT - شبکه TRC20 / TON)">تتر (USDT - شبکه TRC20 یا TON)</option>
+            <option value="کارت به کارت شتاب (ریالی ایران)">کارت به کارت شتاب (ریالی ایران)</option>
+            <option value="کیف پول تون / تلگرام استارز">تون کوین / تلگرام والت (TON / Stars)</option>
+            <option value="بیت کوین یا اتریوم">بیت کوین یا اتریوم (BTC / ETH)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-medium text-zinc-300 mb-1.5">یادداشت سفارش:</label>
+          <input type="text" id="tg-input-note" placeholder="مثال: تحویل سریع نسخه استیم" class="w-full px-4 py-2.5 bg-surface-container-low border border-zinc-700 text-zinc-100 rounded-sm text-sm focus:border-surface-tint outline-none" />
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <button id="btn-send-telegram" class="flex-1 py-3.5 bg-[#0088cc] hover:bg-[#0099e6] text-white font-bold text-sm uppercase rounded-sm shadow-[0_0_20px_rgba(0,136,204,0.5)] flex items-center justify-center gap-2 transition-all">
+          <span class="material-symbols-outlined text-base">send</span>
+          <span>ارسال مستقیم به تلگرام</span>
+        </button>
+
+        <button id="btn-copy-order-text" class="py-3.5 px-5 bg-surface-container-low border border-surface-tint/50 text-surface-tint hover:bg-surface-tint/10 font-bold text-sm rounded-sm flex items-center justify-center gap-2 transition-all">
+          <span class="material-symbols-outlined text-base">content_copy</span>
+          <span>کپی متن سفارش</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Telegram Contact Button -->
+  <a href="https://t.me/NeoncoastGameBot" target="_blank" rel="noopener noreferrer" class="telegram-pulse fixed bottom-6 left-6 z-40 w-14 h-14 bg-[#0088cc] text-white rounded-full flex items-center justify-center shadow-[0_0_25px_rgba(0,136,204,0.6)] hover:scale-110 transition-transform group" title="ارتباط مستقیم در تلگرام">
+    <span class="material-symbols-outlined text-2xl group-hover:rotate-12 transition-transform">send</span>
+  </a>
+
+  <!-- ========================================================================= -->
+  <!-- FOOTER -->
+  <!-- ========================================================================= -->
+  <footer class="w-full bg-surface-container-lowest border-t border-surface-tint/15 py-12 relative z-20 mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 text-center space-y-4">
+      <div class="flex items-center justify-center gap-3">
+        <img class="h-6 opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsdG9sxqIWpN43WQZGMdxKc4HKgvq706lVSVgZM9sIzQ6PL8B0UptCgoHZatf8pAkaiCFCxd6yX00xUA_uz5S-UqU9DzmXWaz8DYfT2b_AQOb6F-ZFsmmE3UjgHAddr399inUW1NJ5RhaBZTchJuwoKb1vUrG_NwyyUofQBAtEFgO9XpQT9tGO_YN-GywglrSSDvNJwGwobymelyOdM8J01ZO8q8mbPTrmK3VX99eFTGwSdMxaJXfdvw" alt="Neoncoast Systems" />
+        <span class="font-mono text-xs text-zinc-400 uppercase tracking-widest">NEONCOAST UPLINK // پشتیبانی و سفارش مستقیم تلگرام</span>
+      </div>
+      <div class="text-[11px] text-zinc-600 font-mono">
+        © 2026 NEONCOAST. CLOUDFLARE PAGES READY.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vanilla JS Engine -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
